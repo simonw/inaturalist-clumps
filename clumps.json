@@ -7,9 +7,9 @@
     "max_distance_km": 5.0,
     "max_hours": 3.0
   },
-  "total_observations": 536,
+  "total_observations": 537,
   "skipped_no_time_or_location": 2,
-  "total_clumps": 297,
+  "total_clumps": 298,
   "clumps": [
     {
       "id": 9687475,
@@ -50793,6 +50793,158 @@
         "breadcrumb": [
           128640,
           348,
+          14,
+          1,
+          97394
+        ]
+      }
+    },
+    {
+      "id": 417528045,
+      "started_at": "2026-11-28T15:00:00-08:00",
+      "ended_at": "2026-11-28T15:00:00-08:00",
+      "duration_hours": 0.0,
+      "centroid": [
+        37.810639,
+        -122.411589
+      ],
+      "bbox": [
+        [
+          37.810639,
+          -122.411589
+        ],
+        [
+          37.810639,
+          -122.411589
+        ]
+      ],
+      "span_km": 0.0,
+      "observation_count": 1,
+      "species": [
+        {
+          "scientific_name": "Zalophus californianus",
+          "common_name": "California Sea Lion",
+          "count": 1
+        }
+      ],
+      "observations": [
+        {
+          "id": 417528045,
+          "uri": "https://www.inaturalist.org/observations/417528045",
+          "user_login": "simon583",
+          "observed_at": "2026-11-28T15:00:00-08:00",
+          "latitude": 37.8106394804,
+          "longitude": -122.4115893347,
+          "positional_accuracy_m": 10,
+          "obscured": false,
+          "geoprivacy": null,
+          "place_guess": "San Francisco Bay, San Francisco, CA, US",
+          "place_ids": [
+            1,
+            14,
+            854,
+            9853,
+            50422,
+            54321,
+            59613,
+            62068,
+            62332,
+            62622,
+            63097,
+            63279,
+            65360,
+            66741,
+            80718,
+            92151,
+            92337,
+            93467,
+            94045,
+            95504,
+            96034,
+            96057,
+            96683,
+            96687,
+            97394,
+            112245,
+            118564,
+            119138,
+            129174,
+            133888,
+            134683,
+            140260,
+            157661,
+            166265,
+            207217,
+            240699,
+            240755,
+            240851
+          ],
+          "taxon": {
+            "id": 41740,
+            "scientific_name": "Zalophus californianus",
+            "common_name": "California Sea Lion",
+            "rank": "species"
+          },
+          "species_guess": null,
+          "photos": [
+            {
+              "id": 769123240,
+              "thumbnail_url": "https://static.inaturalist.org/photos/769123240/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/769123240/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/769123240/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            },
+            {
+              "id": 769123266,
+              "thumbnail_url": "https://static.inaturalist.org/photos/769123266/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/769123266/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/769123266/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            },
+            {
+              "id": 769123300,
+              "thumbnail_url": "https://static.inaturalist.org/photos/769123300/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/769123300/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/769123300/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            },
+            {
+              "id": 769123334,
+              "thumbnail_url": "https://static.inaturalist.org/photos/769123334/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/769123334/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/769123334/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1364
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            }
+          ]
+        }
+      ],
+      "location": {
+        "place_guess": "San Francisco Bay, San Francisco, CA, US",
+        "place_id": 240699,
+        "display_name": "Pier 39 area, CA, US",
+        "breadcrumb": [
+          240699,
+          854,
           14,
           1,
           97394
