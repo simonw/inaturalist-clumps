@@ -21504,7 +21504,8 @@
             148209,
             152127,
             178788,
-            227019
+            227019,
+            243896
           ],
           "taxon": {
             "id": 4940,
@@ -21531,10 +21532,11 @@
       ],
       "location": {
         "place_guess": "Santa Barbara Channel, CA, US",
-        "place_id": 108807,
-        "display_name": "Campus Point State Marine Conservation Area, US, CA",
+        "place_id": 243896,
+        "display_name": "Sands Beach",
         "breadcrumb": [
-          108807,
+          243896,
+          123900,
           1531,
           14,
           1,
@@ -51515,6 +51517,19 @@
         7190
       ]
     },
+    "243896": {
+      "name": "Sands Beach",
+      "display_name": "Sands Beach",
+      "admin_level": null,
+      "place_type": 16,
+      "ancestor_ids": [
+        97394,
+        1,
+        14,
+        1531,
+        123900
+      ]
+    },
     "5821": {
       "name": "Capitol Park",
       "display_name": "Capitol Park, CA, US",
@@ -51780,18 +51795,6 @@
         1,
         14,
         54030
-      ]
-    },
-    "108807": {
-      "name": "Campus Point State Marine Conservation Area",
-      "display_name": "Campus Point State Marine Conservation Area, US, CA",
-      "admin_level": null,
-      "place_type": null,
-      "ancestor_ids": [
-        97394,
-        1,
-        14,
-        1531
       ]
     },
     "92426": {
