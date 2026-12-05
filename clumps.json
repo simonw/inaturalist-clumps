@@ -7,9 +7,9 @@
     "max_distance_km": 5.0,
     "max_hours": 3.0
   },
-  "total_observations": 537,
+  "total_observations": 540,
   "skipped_no_time_or_location": 2,
-  "total_clumps": 298,
+  "total_clumps": 299,
   "clumps": [
     {
       "id": 9687475,
@@ -50947,6 +50947,266 @@
         "breadcrumb": [
           240699,
           854,
+          14,
+          1,
+          97394
+        ]
+      }
+    },
+    {
+      "id": 418653485,
+      "started_at": "2026-12-04T16:46:00-08:00",
+      "ended_at": "2026-12-04T16:49:00-08:00",
+      "duration_hours": 0.05,
+      "centroid": [
+        37.502475,
+        -122.482795
+      ],
+      "bbox": [
+        [
+          37.502315,
+          -122.483228
+        ],
+        [
+          37.502633,
+          -122.4822
+        ]
+      ],
+      "span_km": 0.0974,
+      "observation_count": 3,
+      "species": [
+        {
+          "scientific_name": "Phoca vitulina richardii",
+          "common_name": "Pacific Harbor Seal",
+          "count": 1
+        },
+        {
+          "scientific_name": "Zalophus californianus",
+          "common_name": "California Sea Lion",
+          "count": 1
+        },
+        {
+          "scientific_name": "Ardea herodias",
+          "common_name": "Great Blue Heron",
+          "count": 1
+        }
+      ],
+      "observations": [
+        {
+          "id": 418653485,
+          "uri": "https://www.inaturalist.org/observations/418653485",
+          "user_login": "simon583",
+          "observed_at": "2026-12-04T16:46:00-08:00",
+          "latitude": 37.502633254,
+          "longitude": -122.4829557595,
+          "positional_accuracy_m": 12,
+          "obscured": false,
+          "geoprivacy": null,
+          "place_guess": "Pillar Point Harbor, CA, US",
+          "place_ids": [
+            1,
+            14,
+            1919,
+            9853,
+            50422,
+            51330,
+            53576,
+            54030,
+            54321,
+            59613,
+            62068,
+            62332,
+            62622,
+            63279,
+            65360,
+            66741,
+            80718,
+            92151,
+            92337,
+            94045,
+            95504,
+            96034,
+            96057,
+            96683,
+            96687,
+            97394,
+            112245,
+            118564,
+            119138,
+            120714,
+            128254,
+            128797,
+            133888,
+            140260
+          ],
+          "taxon": {
+            "id": 117766,
+            "scientific_name": "Phoca vitulina richardii",
+            "common_name": "Pacific Harbor Seal",
+            "rank": "subspecies"
+          },
+          "species_guess": null,
+          "photos": [
+            {
+              "id": 771375166,
+              "thumbnail_url": "https://static.inaturalist.org/photos/771375166/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/771375166/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/771375166/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            }
+          ]
+        },
+        {
+          "id": 418653533,
+          "uri": "https://www.inaturalist.org/observations/418653533",
+          "user_login": "simon583",
+          "observed_at": "2026-12-04T16:47:00-08:00",
+          "latitude": 37.5023146521,
+          "longitude": -122.4832278898,
+          "positional_accuracy_m": 28,
+          "obscured": false,
+          "geoprivacy": null,
+          "place_guess": "Pillar Point Harbor, CA, US",
+          "place_ids": [
+            1,
+            14,
+            1919,
+            9853,
+            50422,
+            51330,
+            53576,
+            54030,
+            54321,
+            59613,
+            62068,
+            62332,
+            62622,
+            63279,
+            65360,
+            66741,
+            80718,
+            92151,
+            92337,
+            94045,
+            95504,
+            96034,
+            96057,
+            96683,
+            96687,
+            97394,
+            112245,
+            118564,
+            119138,
+            120714,
+            128254,
+            128797,
+            133888,
+            140260
+          ],
+          "taxon": {
+            "id": 41740,
+            "scientific_name": "Zalophus californianus",
+            "common_name": "California Sea Lion",
+            "rank": "species"
+          },
+          "species_guess": null,
+          "photos": [
+            {
+              "id": 771375275,
+              "thumbnail_url": "https://static.inaturalist.org/photos/771375275/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/771375275/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/771375275/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            }
+          ]
+        },
+        {
+          "id": 418653587,
+          "uri": "https://www.inaturalist.org/observations/418653587",
+          "user_login": "simon583",
+          "observed_at": "2026-12-04T16:49:00-08:00",
+          "latitude": 37.5024771112,
+          "longitude": -122.4821998681,
+          "positional_accuracy_m": 7,
+          "obscured": false,
+          "geoprivacy": null,
+          "place_guess": "Pillar Point Harbor, CA, US",
+          "place_ids": [
+            1,
+            14,
+            1919,
+            9853,
+            50422,
+            51330,
+            53576,
+            54030,
+            54321,
+            59613,
+            62068,
+            62332,
+            62622,
+            63279,
+            65360,
+            66741,
+            80718,
+            92151,
+            92337,
+            94045,
+            95504,
+            96034,
+            96057,
+            96683,
+            96687,
+            97394,
+            112245,
+            118564,
+            119138,
+            120714,
+            128254,
+            128797,
+            133888,
+            140260
+          ],
+          "taxon": {
+            "id": 4956,
+            "scientific_name": "Ardea herodias",
+            "common_name": "Great Blue Heron",
+            "rank": "species"
+          },
+          "species_guess": null,
+          "photos": [
+            {
+              "id": 771375390,
+              "thumbnail_url": "https://static.inaturalist.org/photos/771375390/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/771375390/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/771375390/original.jpg",
+              "original_dimensions": {
+                "width": 1365,
+                "height": 2048
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            }
+          ]
+        }
+      ],
+      "location": {
+        "place_guess": "Pillar Point Harbor, CA, US",
+        "place_id": 53576,
+        "display_name": "Pillar Point Harbor, CA, US",
+        "breadcrumb": [
+          53576,
+          1919,
           14,
           1,
           97394
