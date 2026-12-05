@@ -51045,7 +51045,7 @@
             "common_name": "Pacific Harbor Seal",
             "rank": "subspecies"
           },
-          "species_guess": null,
+          "species_guess": "Pacific Harbor Seal",
           "photos": [
             {
               "id": 771375166,
@@ -51114,7 +51114,7 @@
             "common_name": "California Sea Lion",
             "rank": "species"
           },
-          "species_guess": null,
+          "species_guess": "California Sea Lion",
           "photos": [
             {
               "id": 771375275,
@@ -51183,7 +51183,7 @@
             "common_name": "Great Blue Heron",
             "rank": "species"
           },
-          "species_guess": null,
+          "species_guess": "Great Blue Heron",
           "photos": [
             {
               "id": 771375390,
