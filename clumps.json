@@ -3209,7 +3209,7 @@
         },
         {
           "scientific_name": "Ferocactus townsendianus",
-          "common_name": null,
+          "common_name": "Townsend barrel cactus",
           "count": 1
         },
         {
@@ -3336,7 +3336,7 @@
           "taxon": {
             "id": 206522,
             "scientific_name": "Ferocactus townsendianus",
-            "common_name": null,
+            "common_name": "Townsend barrel cactus",
             "rank": "species"
           },
           "species_guess": "Biznaga barril de San José",
