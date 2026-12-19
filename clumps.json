@@ -7,9 +7,9 @@
     "max_distance_km": 5.0,
     "max_hours": 3.0
   },
-  "total_observations": 544,
+  "total_observations": 545,
   "skipped_no_time_or_location": 2,
-  "total_clumps": 303,
+  "total_clumps": 304,
   "clumps": [
     {
       "id": 9687475,
@@ -51697,6 +51697,115 @@
         "display_name": "Pillar Point Harbor, CA, US",
         "breadcrumb": [
           53576,
+          1919,
+          14,
+          1,
+          97394
+        ]
+      }
+    },
+    {
+      "id": 420930534,
+      "started_at": "2026-12-19T10:28:00-08:00",
+      "ended_at": "2026-12-19T10:28:00-08:00",
+      "duration_hours": 0.0,
+      "centroid": [
+        37.503396,
+        -122.473563
+      ],
+      "bbox": [
+        [
+          37.503396,
+          -122.473563
+        ],
+        [
+          37.503396,
+          -122.473563
+        ]
+      ],
+      "span_km": 0.0,
+      "observation_count": 1,
+      "species": [
+        {
+          "scientific_name": "Molothrus ater",
+          "common_name": "Brown-headed Cowbird",
+          "count": 1
+        }
+      ],
+      "observations": [
+        {
+          "id": 420930534,
+          "uri": "https://www.inaturalist.org/observations/420930534",
+          "user_login": "simon583",
+          "observed_at": "2026-12-19T10:28:00-08:00",
+          "latitude": 37.5033955505,
+          "longitude": -122.4735629439,
+          "positional_accuracy_m": 31,
+          "obscured": false,
+          "geoprivacy": null,
+          "place_guess": "The Alameda, El Granada, CA, US",
+          "place_ids": [
+            1,
+            14,
+            1919,
+            9853,
+            50422,
+            51330,
+            54030,
+            54321,
+            59613,
+            62068,
+            62332,
+            62622,
+            63279,
+            65360,
+            66741,
+            92151,
+            92337,
+            94045,
+            95504,
+            96034,
+            96057,
+            96683,
+            96687,
+            97394,
+            118564,
+            119138,
+            120148,
+            120714,
+            128797,
+            133888,
+            140260,
+            154799
+          ],
+          "taxon": {
+            "id": 10373,
+            "scientific_name": "Molothrus ater",
+            "common_name": "Brown-headed Cowbird",
+            "rank": "species"
+          },
+          "species_guess": null,
+          "photos": [
+            {
+              "id": 776012943,
+              "thumbnail_url": "https://static.inaturalist.org/photos/776012943/medium.jpg",
+              "large_url": "https://static.inaturalist.org/photos/776012943/large.jpg",
+              "original_url": "https://static.inaturalist.org/photos/776012943/original.jpg",
+              "original_dimensions": {
+                "width": 2048,
+                "height": 1365
+              },
+              "attribution": "(c) Simon Willison, all rights reserved",
+              "license_code": null
+            }
+          ]
+        }
+      ],
+      "location": {
+        "place_guess": "The Alameda, El Granada, CA, US",
+        "place_id": 1919,
+        "display_name": "San Mateo County, CA, US",
+        "breadcrumb": [
           1919,
           14,
           1,
